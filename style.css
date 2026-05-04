@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "robota";
+    color:#79AE6F ;
+    font-size: 18px;
+    width: 100;
+    height: 100vh;
+    overflow: hidden;
+}
+
+ul , li {
+    list-style-type: none;
+    padding: 0;
+}
+
+a {
+    display: inline-block;
+    color: #000;
+    text-decoration:none ;
+    transition: .5s;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;;
+    padding-top: 20px;
+}
+
+header nav ul{
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 50px;
+}
+
+nav ul li a:hover{
+    color: #000;
+}
+
+.btn {
+    padding: 10px 30px;
+    color: #fff;
+    background-color: #79AE6F;
+    border: 1px solid #79AE6F;
+    border-radius: 30px;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #79AE6F;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #79AE6F;
+    font-family:"caveat brush" ;
+    margin-bottom :5px; 
+}
+
+p {
+    color:#fff;
+    margin-bottom: 30px;
+}
